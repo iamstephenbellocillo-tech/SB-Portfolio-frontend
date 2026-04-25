@@ -1,7 +1,5 @@
 import { createContext, useContext, useState, useEffect } from 'react';
-import axios from 'axios';
-
-axios.defaults.withCredentials = true;
+import axios from '../api';
 
 const AuthContext = createContext(null);
 

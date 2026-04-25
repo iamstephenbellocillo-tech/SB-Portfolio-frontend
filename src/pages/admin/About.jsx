@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import axios from 'axios';
+import axios from '../../api';
 
 const btn = (extra = {}) => ({
   backgroundColor: 'var(--bg-card)',
